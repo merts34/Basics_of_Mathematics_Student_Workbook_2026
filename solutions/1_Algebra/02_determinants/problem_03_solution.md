@@ -17,9 +17,7 @@ First predict $`\det B`$ using a determinant property, and then verify your pred
 ## 2. Theoretical Background and Concepts
 
 - **Cofactor expansion** along the first row:
-  ```math
-  \det A=a_{11}M_{11}-a_{12}M_{12}+a_{13}M_{13},
-  ```
+  $`\displaystyle \det A=a_{11}M_{11}-a_{12}M_{12}+a_{13}M_{13},`$
   where $`M_{1j}`$ is the $`2\times2`$ determinant obtained by deleting row 1 and column $`j`$.
 - **Row-swap property:** interchanging two rows of a square matrix multiplies its determinant by $`-1`$ (the absolute value stays the same, the sign changes).
 

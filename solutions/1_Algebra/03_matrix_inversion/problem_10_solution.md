@@ -16,9 +16,7 @@ Without using Gauss–Jordan elimination, decide which matrix is invertible. For
 
 - A **diagonal matrix** has nonzero entries only on the main diagonal. Its determinant is the product of the diagonal entries.
 - A diagonal matrix is invertible **if and only if all diagonal entries are nonzero**, and then
-  ```math
-  \mathrm{diag}(d_1,\dots,d_n)^{-1}=\mathrm{diag}\!\left(\frac{1}{d_1},\dots,\frac{1}{d_n}\right).
-  ```
+  $`\displaystyle \mathrm{diag}(d_1,\dots,d_n)^{-1}=\mathrm{diag}\!\left(\frac{1}{d_1},\dots,\frac{1}{d_n}\right).`$
 - Reason: multiplying diagonal matrices multiplies corresponding diagonal entries, so $`d_i\cdot\frac1{d_i}=1`$ on each place.
 
 ## 3. Detailed Step-by-Step Solution

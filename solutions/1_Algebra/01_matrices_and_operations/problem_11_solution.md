@@ -87,9 +87,7 @@ B=\begin{pmatrix}a&b\\0&a\end{pmatrix}=aI+b\begin{pmatrix}0&1\\0&0\end{pmatrix},
 ## 4. Verification and Consistency Checks
 
 - **General check:** for $`B=\begin{pmatrix}a&b\\0&a\end{pmatrix}`$:
-  ```math
-  AB=\begin{pmatrix}a&a+b\\0&a\end{pmatrix},\qquad BA=\begin{pmatrix}a&a+b\\0&a\end{pmatrix}. \ ✔
-  ```
+  $`\displaystyle AB=\begin{pmatrix}a&a+b\\0&a\end{pmatrix},\qquad BA=\begin{pmatrix}a&a+b\\0&a\end{pmatrix}. \ ✔`$
 - **Concrete example:** $`a=2,\ b=5`$: $`B=\begin{pmatrix}2&5\\0&2\end{pmatrix}`$, $`AB=\begin{pmatrix}2&7\\0&2\end{pmatrix}=BA`$. ✔
 - **Counterexample (condition violated):** $`B=\begin{pmatrix}2&0\\3&1\end{pmatrix}`$ from Exercise 4 has $`c=3\neq0`$, and there we indeed found $`AB\neq BA`$ (for a similar $`A`$). Here: $`AB=\begin{pmatrix}5&1\\3&1\end{pmatrix}`$, $`BA=\begin{pmatrix}2&2\\3&4\end{pmatrix}`$, not equal. ✔
 - **Sanity check:** $`B=I`$ ($`a=1,b=0`$) and $`B=A`$ ($`a=1,b=1`$) must commute with $`A`$, and both have the required form. ✔

@@ -9,9 +9,7 @@ For $`u=(1,2,0)`$ and $`v=(0,1,3)`$ compute $`u\times v`$. Use dot products to c
 ## 2. Theoretical Background and Concepts
 
 - **Cross product** (only in $`\mathbb R^3`$):
-  ```math
-  u\times v=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\u_1&u_2&u_3\\v_1&v_2&v_3\end{vmatrix}=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1).
-  ```
+  $`\displaystyle u\times v=\begin{vmatrix}\mathbf i&\mathbf j&\mathbf k\\u_1&u_2&u_3\\v_1&v_2&v_3\end{vmatrix}=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1).`$
 - Properties: $`u\times v`$ is **perpendicular to both** $`u`$ and $`v`$; its length equals the area of the parallelogram spanned by $`u,v`$; its direction follows the **right-hand rule**.
 - **Anticommutativity:** $`v\times u=-(u\times v)`$.
 

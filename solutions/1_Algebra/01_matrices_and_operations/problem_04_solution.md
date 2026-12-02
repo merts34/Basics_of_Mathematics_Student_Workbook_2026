@@ -16,9 +16,7 @@ compute $`AB`$ and $`BA`$. Is $`AB=BA`$? Use this example to explain what noncom
 ## 2. Theoretical Background and Concepts
 
 - **Row-by-column rule:** the entry in row $`i`$, column $`j`$ of $`XY`$ is the dot product of row $`i`$ of $`X`$ with column $`j`$ of $`Y`$:
-  ```math
-  (XY)_{ij}=\sum_k x_{ik}\,y_{kj}.
-  ```
+  $`\displaystyle (XY)_{ij}=\sum_k x_{ik}\,y_{kj}.`$
 - Both $`A`$ and $`B`$ are $`2\times2`$, so both $`AB`$ and $`BA`$ are defined and both are $`2\times2`$.
 - **Commutativity** means $`XY=YX`$. For real numbers this is always true ($`2\cdot3=3\cdot2`$). For matrices it is **not true in general** — matrix multiplication is **noncommutative**. One counterexample is enough to prove that the property fails in general.
 

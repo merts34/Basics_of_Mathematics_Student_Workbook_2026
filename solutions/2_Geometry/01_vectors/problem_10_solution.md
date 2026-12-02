@@ -9,13 +9,9 @@ The points $`A=(0,0,0)`$, $`B=(2,1,0)`$, and $`C=(1,3,2)`$ form a triangle. Cons
 ## 2. Theoretical Background and Concepts
 
 - The length of the cross product equals the area of the parallelogram spanned by the two vectors:
-  ```math
-  \text{Area}_{\text{parallelogram}}=\|\overrightarrow{AB}\times\overrightarrow{AC}\|.
-  ```
+  $`\displaystyle \text{Area}_{\text{parallelogram}}=\|\overrightarrow{AB}\times\overrightarrow{AC}\|.`$
 - Triangle $`ABC`$ is half of that parallelogram:
-  ```math
-  \text{Area}_{\triangle}=\tfrac12\|\overrightarrow{AB}\times\overrightarrow{AC}\|.
-  ```
+  $`\displaystyle \text{Area}_{\triangle}=\tfrac12\|\overrightarrow{AB}\times\overrightarrow{AC}\|.`$
 
 ## 3. Detailed Step-by-Step Solution
 

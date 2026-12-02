@@ -15,13 +15,9 @@ compute $`\det A`$ using Sarrus' rule. Then perform one simple check using a cho
 ## 2. Theoretical Background and Concepts
 
 - **Sarrus' rule** (only for $`3\times3`$ matrices): copy the first two columns to the right of the matrix. Add the products of the three "downward" diagonals and subtract the products of the three "upward" diagonals:
-  ```math
-  \det A=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}.
-  ```
+  $`\displaystyle \det A=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}.`$
 - **Property used for the check – cofactor (Laplace) expansion:** the determinant can be expanded along any row or column; expanding along a column with a zero is quick:
-  ```math
-  \det A=\sum_i (-1)^{i+j}a_{ij}M_{ij},
-  ```
+  $`\displaystyle \det A=\sum_i (-1)^{i+j}a_{ij}M_{ij},`$
   where $`M_{ij}`$ is the $`2\times2`$ determinant left after deleting row $`i`$ and column $`j`$.
 
 ## 3. Detailed Step-by-Step Solution

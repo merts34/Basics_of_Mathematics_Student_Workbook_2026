@@ -49,9 +49,7 @@ A(t)^{-1}=\frac{1}{1-t^2}\begin{pmatrix}1&-t\\-t&1\end{pmatrix},\qquad t\neq\pm1
 
 - The factor $`\frac{1}{1-t^2}`$ requires **division by zero**, so the formula has no meaning; as $`t`$ approaches $`\pm1`$ the entries of $`A(t)^{-1}`$ grow without bound.
 - The matrices themselves become singular:
-  ```math
-  A(1)=\begin{pmatrix}1&1\\1&1\end{pmatrix}\ (\text{two equal rows}),\qquad A(-1)=\begin{pmatrix}1&-1\\-1&1\end{pmatrix}\ (R_2=-R_1).
-  ```
+  $`\displaystyle A(1)=\begin{pmatrix}1&1\\1&1\end{pmatrix}\ (\text{two equal rows}),\qquad A(-1)=\begin{pmatrix}1&-1\\-1&1\end{pmatrix}\ (R_2=-R_1).`$
   Their rows are dependent, so there is no inverse at all — not just a failure of the formula.
 
 <sub>Explanation: at t = 1 or t = −1 the formula would divide by zero. This matches the fact that the two rows become equal or opposite, so the matrix flattens the plane onto a line and cannot be undone.</sub>
@@ -69,9 +67,7 @@ At $`t=\pm1`$ the formula breaks down (division by zero) because $`A(\pm1)`$ has
 ## 4. Verification and Consistency Checks
 
 - **General check:**
-  ```math
-  A(t)\cdot\frac{1}{1-t^2}\begin{pmatrix}1&-t\\-t&1\end{pmatrix}=\frac{1}{1-t^2}\begin{pmatrix}1-t^2 & -t+t\\ t-t & -t^2+1\end{pmatrix}=I. \ ✔
-  ```
+  $`\displaystyle A(t)\cdot\frac{1}{1-t^2}\begin{pmatrix}1&-t\\-t&1\end{pmatrix}=\frac{1}{1-t^2}\begin{pmatrix}1-t^2 & -t+t\\ t-t & -t^2+1\end{pmatrix}=I. \ ✔`$
 - **Numerical example $`t=2`$:** $`A(2)=\begin{pmatrix}1&2\\2&1\end{pmatrix}`$, formula gives $`-\frac13\begin{pmatrix}1&-2\\-2&1\end{pmatrix}`$, and
   $`\begin{pmatrix}1&2\\2&1\end{pmatrix}\begin{pmatrix}-\frac13&\frac23\\\frac23&-\frac13\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}`$. ✔
 - **Special case $`t=0`$:** $`A(0)=I`$ and the formula gives $`I^{-1}=I`$. ✔

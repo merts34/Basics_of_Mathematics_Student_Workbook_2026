@@ -50,9 +50,7 @@ n=v\times w=\big(1\cdot(-1)-(-1)\cdot2,\ \ (-1)\cdot(-1)-1\cdot(-1),\ \ 1\cdot2-
 
 - **Point $`P`$:** $`0+4+3=7`$ ✔
 - **Whole line:** for every $`t`$,
-  ```math
-  (1+t)+2t+3(2-t)=1+t+2t+6-3t=7. \ ✔
-  ```
+  $`\displaystyle (1+t)+2t+3(2-t)=1+t+2t+6-3t=7. \ ✔`$
 
 <sub>Explanation: substituting a general point of the line gives 7 for all t, so the entire line lies in the plane, not just one point.</sub>
 

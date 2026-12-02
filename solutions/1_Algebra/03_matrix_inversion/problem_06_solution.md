@@ -21,9 +21,7 @@ using $`x=A^{-1}b`$. Then substitute the resulting vector back into the equation
 ## 2. Theoretical Background and Concepts
 
 - If $`A`$ is invertible, multiply both sides of $`Ax=b`$ **from the left** by $`A^{-1}`$:
-  ```math
-  A^{-1}Ax=A^{-1}b\ \Rightarrow\ Ix=A^{-1}b\ \Rightarrow\ x=A^{-1}b.
-  ```
+  $`\displaystyle A^{-1}Ax=A^{-1}b\ \Rightarrow\ Ix=A^{-1}b\ \Rightarrow\ x=A^{-1}b.`$
   The solution exists and is unique.
 - $`2\times2`$ inverse formula: $`\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\dfrac{1}{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}`$.
 

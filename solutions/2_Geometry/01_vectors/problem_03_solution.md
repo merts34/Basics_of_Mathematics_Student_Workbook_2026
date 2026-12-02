@@ -10,9 +10,7 @@ For $`v=(3,4)`$ find a unit vector $`e`$ with the same direction and orientation
 
 - A **unit vector** has length $`1`$.
 - **Normalization:** for $`v\neq0`$,
-  ```math
-  e=\frac{v}{\|v\|}.
-  ```
+  $`\displaystyle e=\frac{v}{\|v\|}.`$
   Dividing by a **positive** number keeps the direction and orientation (the arrow points the same way) and makes the length equal to $`1`$.
 - Every nonzero vector can be written as "length × direction": $`v=\|v\|\,e`$.
 

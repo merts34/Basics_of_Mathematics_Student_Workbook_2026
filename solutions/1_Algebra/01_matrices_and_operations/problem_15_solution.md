@@ -18,9 +18,7 @@ Compute $`(AB)C`$ and $`A(BC)`$. Compare the results and the number of intermedi
 
 - **Sizes:** $`A`$ is $`2\times3`$, $`B`$ is $`3\times2`$, $`C`$ is $`2\times2`$. Then $`AB`$ is $`2\times2`$, $`BC`$ is $`3\times2`$, and $`ABC`$ is $`2\times2`$.
 - **Associativity:** for all matrices of compatible sizes,
-  ```math
-  (AB)C=A(BC).
-  ```
+  $`\displaystyle (AB)C=A(BC).`$
   So the product $`ABC`$ has one well-defined value, and brackets are not needed. (The order of the matrices must not change — only the grouping.)
 - **Cost of a product:** multiplying an $`m\times n`$ matrix by an $`n\times p`$ matrix needs $`m\cdot p`$ entries, each computed with $`n`$ multiplications and $`n-1`$ additions, i.e. $`mnp`$ multiplications and $`mp(n-1)`$ additions in total.
 

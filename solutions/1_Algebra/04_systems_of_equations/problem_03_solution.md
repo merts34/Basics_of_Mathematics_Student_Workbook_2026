@@ -16,9 +16,7 @@ Show how the contradiction appears in the matrix after elimination and interpret
 
 - A system is **inconsistent** if it has no solution.
 - In the augmented matrix, inconsistency shows up as a row of the form
-  ```math
-  \left[\begin{array}{cc|c}0&0&c\end{array}\right]\quad\text{with } c\neq0,
-  ```
+  $`\displaystyle \left[\begin{array}{cc|c}0&0&c\end{array}\right]\quad\text{with } c\neq0,`$
   which represents the false equation $`0x+0y=c`$, i.e. $`0=c`$.
 - Row operations do not change the set of solutions, so if the reduced system has no solution, neither does the original one.
 

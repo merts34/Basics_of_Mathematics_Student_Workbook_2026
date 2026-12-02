@@ -9,9 +9,7 @@ Find the equation of the plane through $`P=(1,-2,3)`$ and perpendicular to $`n=(
 ## 2. Theoretical Background and Concepts
 
 - A point $`X=(x,y,z)`$ lies in the plane through $`P`$ with normal $`n`$ $`\iff`$ the vector $`\overrightarrow{PX}`$ lies in the plane $`\iff`$ $`\overrightarrow{PX}\perp n`$:
-  ```math
-  n\cdot(X-P)=0.
-  ```
+  $`\displaystyle n\cdot(X-P)=0.`$
 - Expanded, this gives the general form $`ax+by+cz=d`$ with $`(a,b,c)=n`$.
 
 ## 3. Detailed Step-by-Step Solution

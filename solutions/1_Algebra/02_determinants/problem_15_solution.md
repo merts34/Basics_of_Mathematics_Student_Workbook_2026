@@ -84,8 +84,6 @@ Properties used in order: product rule, inverse rule, transpose rule. The $`B`$-
 
 - **Concrete example:** $`A=\begin{pmatrix}-2&0\\0&1\end{pmatrix}`$ ($`\det=-2`$), $`B=\begin{pmatrix}1&1\\0&3\end{pmatrix}`$ ($`\det=3`$), $`B^{-1}=\begin{pmatrix}1&-\tfrac13\\0&\tfrac13\end{pmatrix}`$.
   $`A^TB=\begin{pmatrix}-2&-2\\0&3\end{pmatrix}`$, and
-  ```math
-  B^{-1}A^TB=\begin{pmatrix}1&-\tfrac13\\0&\tfrac13\end{pmatrix}\begin{pmatrix}-2&-2\\0&3\end{pmatrix}=\begin{pmatrix}-2&-3\\0&1\end{pmatrix},
-  ```
+  $`\displaystyle B^{-1}A^TB=\begin{pmatrix}1&-\tfrac13\\0&\tfrac13\end{pmatrix}\begin{pmatrix}-2&-2\\0&3\end{pmatrix}=\begin{pmatrix}-2&-3\\0&1\end{pmatrix},`$
   whose determinant is $`(-2)\cdot1-(-3)\cdot0=-2`$. ✔
 - **Independence of $`B`$:** the result does not depend on $`\det B`$, consistent with the cancellation argument. ✔

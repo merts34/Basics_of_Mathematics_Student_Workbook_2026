@@ -10,9 +10,7 @@ Find a polynomial $`p(x)=ax^2+bx+c`$ whose graph passes through $`(0,1)`$, $`(1,
 
 - The graph passes through a point $`(x_0,y_0)`$ exactly when $`p(x_0)=y_0`$.
 - Substituting a fixed number $`x_0`$ gives an equation that is **linear in the unknown coefficients** $`a,b,c`$:
-  ```math
-  a\,x_0^2+b\,x_0+c=y_0.
-  ```
+  $`\displaystyle a\,x_0^2+b\,x_0+c=y_0.`$
 - Three points give three linear equations for three unknowns, which we solve by elimination.
 
 ## 3. Detailed Step-by-Step Solution

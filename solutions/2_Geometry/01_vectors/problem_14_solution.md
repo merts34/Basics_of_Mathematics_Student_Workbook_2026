@@ -10,9 +10,7 @@ Given a point $`P=(4,1)`$ and a line through the origin with direction $`v=(1,2)
 
 - The line is $`\ell=\{t\,v:\ t\in\mathbb R\}`$.
 - The closest point of $`\ell`$ to $`P`$ is the **orthogonal projection** of the vector $`p=\overrightarrow{OP}`$ onto $`v`$:
-  ```math
-  Q=\mathrm{proj}_vp=\frac{p\cdot v}{v\cdot v}\,v.
-  ```
+  $`\displaystyle Q=\mathrm{proj}_vp=\frac{p\cdot v}{v\cdot v}\,v.`$
 - The segment $`PQ`$ is then perpendicular to the line, and by Pythagoras every other point of the line is farther away.
 - Distance: $`d(P,\ell)=\|p-Q\|`$.
 

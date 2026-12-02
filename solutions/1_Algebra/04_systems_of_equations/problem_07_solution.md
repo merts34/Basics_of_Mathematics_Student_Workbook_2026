@@ -5,9 +5,7 @@
 Do not solve all of the following systems completely. For each situation, choose the method that best uses its structure and justify your choice:
 
 1. one system with a triangular coefficient matrix
-   ```math
-   \begin{cases}2x-y=3,\\4y=8;\end{cases}
-   ```
+   $`\displaystyle \begin{cases}2x-y=3,\\4y=8;\end{cases}`$
 2. three systems $`Ax=b_i`$ with the same invertible matrix $`A`$, when $`A^{-1}`$ is already known;
 3. one $`3\times3`$ system for which the inverse matrix is not given and the goal is only to find one solution vector.
 

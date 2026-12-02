@@ -15,9 +15,7 @@ span a parallelogram. Compute its area using a determinant. Then reverse the ord
 ## 2. Theoretical Background and Concepts
 
 - If $`u`$ and $`v`$ are placed as the columns of a $`2\times2`$ matrix, then
-  ```math
-  \text{Area of the parallelogram spanned by } u,v=\big|\det\begin{pmatrix}u&v\end{pmatrix}\big|.
-  ```
+  $`\displaystyle \text{Area of the parallelogram spanned by } u,v=\big|\det\begin{pmatrix}u&v\end{pmatrix}\big|.`$
 - The **sign** of the determinant describes the **orientation**: it is positive if turning from $`u`$ to $`v`$ (through the smaller angle) is counterclockwise, and negative if it is clockwise.
 - Swapping two columns changes the sign of the determinant.
 
@@ -65,7 +63,5 @@ Reversing the order changes the sign of the determinant (orientation), but not t
 ## 4. Verification and Consistency Checks
 
 - **Geometric check (box method):** the parallelogram with vertices $`0,\ u=(3,1),\ v=(1,4),\ u+v=(4,5)`$ fits in the rectangle $`[0,4]\times[0,5]`$ of area $`20`$. The four corner triangles have areas $`\tfrac12\cdot3\cdot1`$, $`\tfrac12\cdot1\cdot4`$, $`\tfrac12\cdot3\cdot1`$, $`\tfrac12\cdot1\cdot4`$, and the two small corner rectangles have area $`1\cdot1`$ each:
-  ```math
-  20-(1.5+2+1.5+2)-(1+1)=20-7-2=11. \ ✔
-  ```
+  $`\displaystyle 20-(1.5+2+1.5+2)-(1+1)=20-7-2=11. \ ✔`$
 - **Orientation check:** $`u`$ points at angle $`\arctan(1/3)\approx18.4^\circ`$ and $`v`$ at $`\arctan4\approx76^\circ`$, so turning from $`u`$ to $`v`$ is counterclockwise, consistent with the positive sign. ✔

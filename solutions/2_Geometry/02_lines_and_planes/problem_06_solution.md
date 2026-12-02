@@ -17,9 +17,7 @@ First use the normal vectors to decide whether the planes are parallel. If not, 
 - For a plane $`ax+by+cz=d`$, the normal vector is $`n=(a,b,c)`$.
 - Planes are **parallel** $`\iff`$ their normal vectors are parallel.
 - The **angle between planes** is the angle between their normals (taken in $`[0^\circ,90^\circ]`$):
-  ```math
-  \cos\varphi=\frac{|n_1\cdot n_2|}{\|n_1\|\,\|n_2\|}.
-  ```
+  $`\displaystyle \cos\varphi=\frac{|n_1\cdot n_2|}{\|n_1\|\,\|n_2\|}.`$
 
 ## 3. Detailed Step-by-Step Solution
 

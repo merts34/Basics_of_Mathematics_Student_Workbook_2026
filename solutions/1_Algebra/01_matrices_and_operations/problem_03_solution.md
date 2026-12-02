@@ -23,9 +23,7 @@ determine whether they are defined. If so, state the size of the result. Justify
 - **Dimension compatibility condition:** the product $`XY`$ of an $`m\times n`$ matrix $`X`$ and a $`p\times q`$ matrix $`Y`$ is defined **only when $`n=p`$**, i.e. the number of columns of the left factor equals the number of rows of the right factor.
 - **Size of the result:** if $`X`$ is $`m\times n`$ and $`Y`$ is $`n\times q`$, then $`XY`$ is $`m\times q`$ (the "outer" numbers).
 - **Why:** the entry $`(XY)_{ij}`$ is computed as row $`i`$ of $`X`$ times column $`j`$ of $`Y`$:
-  ```math
-  (XY)_{ij}=\sum_{k=1}^{n}x_{ik}\,y_{kj}.
-  ```
+  $`\displaystyle (XY)_{ij}=\sum_{k=1}^{n}x_{ik}\,y_{kj}.`$
   A row of $`X`$ has $`n`$ entries and a column of $`Y`$ has $`p`$ entries; they can be paired up only if $`n=p`$.
 - A practical way to check: write the sizes next to each other, $`(m\times \underline{n})(\underline{p}\times q)`$. The **inner** numbers must match; the **outer** numbers give the size of the result.
 

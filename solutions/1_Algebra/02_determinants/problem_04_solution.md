@@ -16,9 +16,7 @@ State the rule for an arbitrary triangular matrix and explain it using this exam
 
 - A matrix is **upper triangular** if all entries below the main diagonal are zero, and **lower triangular** if all entries above the main diagonal are zero.
 - **Rule:** the determinant of any triangular (upper or lower) matrix equals the **product of its diagonal entries**:
-  ```math
-  \det T=t_{11}\,t_{22}\cdots t_{nn}.
-  ```
+  $`\displaystyle \det T=t_{11}\,t_{22}\cdots t_{nn}.`$
 
 ## 3. Detailed Step-by-Step Solution
 

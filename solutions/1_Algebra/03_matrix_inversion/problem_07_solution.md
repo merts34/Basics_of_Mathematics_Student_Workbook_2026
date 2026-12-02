@@ -15,9 +15,7 @@ compute $`(AB)^{-1}`$ and $`B^{-1}A^{-1}`$. Check that the results are the same 
 ## 2. Theoretical Background and Concepts
 
 - **Inverse of a product:** if $`A`$ and $`B`$ are invertible, then
-  ```math
-  (AB)^{-1}=B^{-1}A^{-1}.
-  ```
+  $`\displaystyle (AB)^{-1}=B^{-1}A^{-1}.`$
   Proof: $`(AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}=AIA^{-1}=AA^{-1}=I`$ (and similarly in the other order).
 - Inverse of a diagonal matrix: invert each diagonal entry.
 
@@ -88,7 +86,5 @@ The order is reversed because undoing a sequence of transformations must start w
 ## 4. Verification and Consistency Checks
 
 - **Definition check:**
-  ```math
-  (AB)(B^{-1}A^{-1})=\begin{pmatrix}2&3\\0&3\end{pmatrix}\begin{pmatrix}\frac12&-\frac12\\0&\frac13\end{pmatrix}=\begin{pmatrix}1&-1+1\\0&1\end{pmatrix}=I. \ ✔
-  ```
+  $`\displaystyle (AB)(B^{-1}A^{-1})=\begin{pmatrix}2&3\\0&3\end{pmatrix}\begin{pmatrix}\frac12&-\frac12\\0&\frac13\end{pmatrix}=\begin{pmatrix}1&-1+1\\0&1\end{pmatrix}=I. \ ✔`$
 - **Determinant:** $`\det(B^{-1}A^{-1})=\frac12\cdot\frac13=\frac16=\frac{1}{\det(AB)}`$. ✔

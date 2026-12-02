@@ -70,8 +70,6 @@ Example: $`A=\begin{pmatrix}1&0\\0&-1\end{pmatrix}`$ (reflection across the $`x`
 ## 4. Verification and Consistency Checks
 
 - **Another example:** the swap matrix $`P=\begin{pmatrix}0&1\\1&0\end{pmatrix}`$ (reflection across the line $`y=x`$):
-  ```math
-  P^2=\begin{pmatrix}0\cdot0+1\cdot1 & 0\cdot1+1\cdot0\\ 1\cdot0+0\cdot1 & 1\cdot1+0\cdot0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I. \ ✔
-  ```
+  $`\displaystyle P^2=\begin{pmatrix}0\cdot0+1\cdot1 & 0\cdot1+1\cdot0\\ 1\cdot0+0\cdot1 & 1\cdot1+0\cdot0\end{pmatrix}=\begin{pmatrix}1&0\\0&1\end{pmatrix}=I. \ ✔`$
 - **Determinant check:** $`A^2=I`$ gives $`(\det A)^2=1`$, so $`\det A=\pm1`$. For our example $`\det A=-1`$ ✔ (reflections reverse orientation).
 - **Formula check:** the $`2\times2`$ formula gives $`A^{-1}=\frac{1}{-1}\begin{pmatrix}-1&0\\0&1\end{pmatrix}=\begin{pmatrix}1&0\\0&-1\end{pmatrix}=A`$. ✔

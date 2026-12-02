@@ -15,9 +15,7 @@ Show the augmented matrix $`[A\mid I]`$ after successive operations and explain 
 ## 2. Theoretical Background and Concepts
 
 - **Gauss–Jordan method:** write the augmented matrix $`[A\mid I]`$ and apply elementary row operations to the whole matrix until the left part becomes $`I`$. Then the right part is $`A^{-1}`$:
-  ```math
-  [A\mid I]\ \longrightarrow\ [I\mid A^{-1}].
-  ```
+  $`\displaystyle [A\mid I]\ \longrightarrow\ [I\mid A^{-1}].`$
 - Every elementary row operation is the same as multiplying from the left by an **elementary matrix** $`E`$.
 
 ## 3. Detailed Step-by-Step Solution
@@ -89,7 +87,5 @@ A^{-1}=\begin{pmatrix}-5&2\\3&-1\end{pmatrix}.
 ## 4. Verification and Consistency Checks
 
 - **Multiplication:**
-  ```math
-  AA^{-1}=\begin{pmatrix}1&2\\3&5\end{pmatrix}\begin{pmatrix}-5&2\\3&-1\end{pmatrix}=\begin{pmatrix}-5+6&2-2\\-15+15&6-5\end{pmatrix}=I. \ ✔
-  ```
+  $`\displaystyle AA^{-1}=\begin{pmatrix}1&2\\3&5\end{pmatrix}\begin{pmatrix}-5&2\\3&-1\end{pmatrix}=\begin{pmatrix}-5+6&2-2\\-15+15&6-5\end{pmatrix}=I. \ ✔`$
 - **$`2\times2`$ formula:** $`\det A=5-6=-1`$, so $`A^{-1}=\frac{1}{-1}\begin{pmatrix}5&-2\\-3&1\end{pmatrix}=\begin{pmatrix}-5&2\\3&-1\end{pmatrix}`$. ✔

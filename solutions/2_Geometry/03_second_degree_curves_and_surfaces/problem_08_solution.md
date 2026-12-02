@@ -15,9 +15,7 @@ to canonical form. Find the center and radius. Give two points on the sphere and
 ## 2. Theoretical Background and Concepts
 
 - A sphere with center $`(x_0,y_0,z_0)`$ and radius $`r`$ is the set of points at distance $`r`$ from the center:
-  ```math
-  (x-x_0)^2+(y-y_0)^2+(z-z_0)^2=r^2.
-  ```
+  $`\displaystyle (x-x_0)^2+(y-y_0)^2+(z-z_0)^2=r^2.`$
 - We obtain it by completing the square in each variable separately — exactly as for a circle, with one more variable.
 
 ## 3. Detailed Step-by-Step Solution

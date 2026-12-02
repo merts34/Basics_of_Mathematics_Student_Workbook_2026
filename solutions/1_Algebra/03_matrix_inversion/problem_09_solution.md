@@ -16,9 +16,7 @@ Solve the equation $`AX=B`$ for $`X`$. Before calculating, decide on which side 
 
 - Matrix multiplication is not commutative, so we cannot "divide" by $`A`$. Instead, we multiply both sides by $`A^{-1}`$ **on the same side where $`A`$ stands next to $`X`$**.
 - In $`AX=B`$, the matrix $`A`$ is on the **left** of $`X`$, so we multiply both sides by $`A^{-1}`$ **from the left**:
-  ```math
-  A^{-1}AX=A^{-1}B\ \Rightarrow\ X=A^{-1}B.
-  ```
+  $`\displaystyle A^{-1}AX=A^{-1}B\ \Rightarrow\ X=A^{-1}B.`$
 - Multiplying from the right would give $`AXA^{-1}=BA^{-1}`$, which does not isolate $`X`$.
 
 ## 3. Detailed Step-by-Step Solution
@@ -67,8 +65,6 @@ X=A^{-1}B=\begin{pmatrix}-1&-7\\2&4\end{pmatrix}.
 
 - **Substitution:** $`AX=B`$ was confirmed in Step 4. ✔
 - **The wrong side gives a wrong answer:**
-  ```math
-  BA^{-1}=\begin{pmatrix}3&1\\2&4\end{pmatrix}\begin{pmatrix}1&-2\\0&1\end{pmatrix}=\begin{pmatrix}3&-5\\2&0\end{pmatrix},
-  ```
+  $`\displaystyle BA^{-1}=\begin{pmatrix}3&1\\2&4\end{pmatrix}\begin{pmatrix}1&-2\\0&1\end{pmatrix}=\begin{pmatrix}3&-5\\2&0\end{pmatrix},`$
   and $`A\cdot BA^{-1}=\begin{pmatrix}7&-5\\2&0\end{pmatrix}\neq B`$. This shows that the side on which $`A^{-1}`$ is used really matters. ✔
 - **Determinant:** $`\det X=\det A^{-1}\det B=1\cdot(12-2)=10`$; directly $`(-1)\cdot4-(-7)\cdot2=-4+14=10`$. ✔

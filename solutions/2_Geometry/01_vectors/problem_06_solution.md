@@ -15,9 +15,7 @@ and verify that $`r\cdot v=0`$. Explain this result geometrically.
 ## 2. Theoretical Background and Concepts
 
 - The **orthogonal projection** of $`u`$ onto the direction of $`v\neq0`$ is
-  ```math
-  \mathrm{proj}_v u=\frac{u\cdot v}{v\cdot v}\,v.
-  ```
+  $`\displaystyle \mathrm{proj}_v u=\frac{u\cdot v}{v\cdot v}\,v.`$
   It is the "shadow" of $`u`$ on the line spanned by $`v`$, when light falls perpendicularly onto that line.
 - The remainder $`r=u-\mathrm{proj}_vu`$ is the component of $`u`$ **perpendicular** to $`v`$, so $`u=\mathrm{proj}_vu+r`$ splits $`u`$ into a parallel and a perpendicular part.
 

@@ -15,9 +15,7 @@ Identify a specific relation between $`u`$ and $`v`$, decide whether the three v
 ## 2. Theoretical Background and Concepts
 
 - Vectors $`u,v,w`$ are **linearly independent** if the only solution of
-  ```math
-  \alpha u+\beta v+\gamma w=0
-  ```
+  $`\displaystyle \alpha u+\beta v+\gamma w=0`$
   is $`\alpha=\beta=\gamma=0`$. If there is a solution with some coefficient $`\neq0`$, they are **linearly dependent**.
 - If a set of vectors contains a dependent **subset** (e.g. two parallel vectors), the whole set is dependent — we just give the remaining vectors coefficient $`0`$.
 
@@ -60,8 +58,6 @@ $`v=2u`$, so $`2u-v+0w=0`$ is a nontrivial relation. The vectors $`u,v,w`$ are l
 ## 4. Verification and Consistency Checks
 
 - **Determinant check:** the matrix with rows $`u,v,w`$ has two proportional rows, so
-  ```math
-  \det\begin{pmatrix}1&2&3\\2&4&6\\0&1&1\end{pmatrix}=0
-  ```
+  $`\displaystyle \det\begin{pmatrix}1&2&3\\2&4&6\\0&1&1\end{pmatrix}=0`$
   (directly: $`1(4-6)-2(2-0)+3(2-0)=-2-4+6=0`$). ✔
 - **Span:** $`u`$ and $`w`$ are not parallel, so $`u,v,w`$ span exactly a plane (dimension 2), not all of $`\mathbb R^3`$. ✔

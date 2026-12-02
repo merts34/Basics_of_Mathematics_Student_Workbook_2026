@@ -18,9 +18,7 @@ Reading a row echelon form $`[U\mid c]`$:
 
 1. If there is a row $`[0\ \cdots\ 0\mid c]`$ with $`c\neq0`$, the system is **inconsistent**.
 2. Otherwise the system is consistent, and
-   ```math
-   \#\text{free variables}=\#\text{unknowns}-\#\text{pivots}.
-   ```
+   $`\displaystyle \#\text{free variables}=\#\text{unknowns}-\#\text{pivots}.`$
    - 0 free variables → exactly one solution;
    - at least 1 free variable → infinitely many solutions.
 

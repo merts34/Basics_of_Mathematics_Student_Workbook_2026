@@ -39,13 +39,9 @@ t^2-2=0\iff t^2=2\iff t=\sqrt2\ \text{ or }\ t=-\sqrt2.
 ### Step 3 – Interpretation
 
 - For $`t=\pm\sqrt2`$ the determinant is $`0`$, so $`A(t)`$ has **no inverse**: the rows are dependent. For example, for $`t=\sqrt2`$:
-  ```math
-  \text{row}_2=(2,\sqrt2)=\sqrt2\cdot(\sqrt2,1)=\sqrt2\cdot\text{row}_1.
-  ```
+  $`\displaystyle \text{row}_2=(2,\sqrt2)=\sqrt2\cdot(\sqrt2,1)=\sqrt2\cdot\text{row}_1.`$
 - For every other real $`t`$ the determinant is nonzero and $`A(t)`$ **is invertible**, with
-  ```math
-  A(t)^{-1}=\frac{1}{t^2-2}\begin{pmatrix}t&-1\\-2&t\end{pmatrix}.
-  ```
+  $`\displaystyle A(t)^{-1}=\frac{1}{t^2-2}\begin{pmatrix}t&-1\\-2&t\end{pmatrix}.`$
 
 <sub>Explanation: for these two special values the second row becomes a multiple of the first row, so the matrix squashes the plane onto a line and cannot be reversed. For all other t the inverse formula works.</sub>
 

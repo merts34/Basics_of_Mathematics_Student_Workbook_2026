@@ -22,13 +22,9 @@ Explain why matrix addition is possible only for matrices of the same size.
 ## 2. Theoretical Background and Concepts
 
 - **Matrix addition/subtraction** is done entry by entry: if $`A=(a_{ij})`$ and $`B=(b_{ij})`$ have the same size, then
-  ```math
-  (A\pm B)_{ij}=a_{ij}\pm b_{ij}.
-  ```
+  $`\displaystyle (A\pm B)_{ij}=a_{ij}\pm b_{ij}.`$
 - **Scalar multiplication** multiplies every entry by the same number $`k`$:
-  ```math
-  (kA)_{ij}=k\,a_{ij}.
-  ```
+  $`\displaystyle (kA)_{ij}=k\,a_{ij}.`$
 - An expression like $`3A-2B`$ is a **linear combination** of matrices: first we multiply each matrix by its scalar, then we subtract entry by entry.
 
 ## 3. Detailed Step-by-Step Solution
@@ -88,12 +84,7 @@ Matrix addition requires equal sizes because it is performed entry by entry, so 
 ## 4. Verification and Consistency Checks
 
 - **Check $`(A+B)-B=A`$:**
-  ```math
-  \begin{pmatrix}5&0\\-1&8\end{pmatrix}-\begin{pmatrix}4&-2\\0&5\end{pmatrix}=\begin{pmatrix}1&2\\-1&3\end{pmatrix}=A. \ ✔
-  ```
+  $`\displaystyle \begin{pmatrix}5&0\\-1&8\end{pmatrix}-\begin{pmatrix}4&-2\\0&5\end{pmatrix}=\begin{pmatrix}1&2\\-1&3\end{pmatrix}=A. \ ✔`$
 - **Check $`3A-2B`$ in a different way:** since $`3A-2B = 3(A-B)+B`$, we can reuse the result of Step 2:
-  ```math
-  3\begin{pmatrix}-3&4\\-1&-2\end{pmatrix}+\begin{pmatrix}4&-2\\0&5\end{pmatrix}
-  =\begin{pmatrix}-9+4&12-2\\-3+0&-6+5\end{pmatrix}=\begin{pmatrix}-5&10\\-3&-1\end{pmatrix}. \ ✔
-  ```
+  $`\displaystyle 3\begin{pmatrix}-3&4\\-1&-2\end{pmatrix}+\begin{pmatrix}4&-2\\0&5\end{pmatrix} =\begin{pmatrix}-9+4&12-2\\-3+0&-6+5\end{pmatrix}=\begin{pmatrix}-5&10\\-3&-1\end{pmatrix}. \ ✔`$
 - **Size check:** all results are $`2\times2`$, the same size as $`A`$ and $`B`$, as expected for addition and scalar multiplication. ✔

@@ -22,12 +22,8 @@ Explain the result geometrically.
 
 - $`R(\theta)`$ rotates every vector of the plane counterclockwise by the angle $`\theta`$ around the origin. Its columns are the images of the basis vectors: $`e_1=(1,0)^T\mapsto(\cos\theta,\sin\theta)^T`$ and $`e_2=(0,1)^T\mapsto(-\sin\theta,\cos\theta)^T`$.
 - **Angle-sum formulas:**
-  ```math
-  \cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta,
-  ```
-  ```math
-  \sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta.
-  ```
+  $`\displaystyle \cos(\alpha+\beta)=\cos\alpha\cos\beta-\sin\alpha\sin\beta,`$
+  $`\displaystyle \sin(\alpha+\beta)=\sin\alpha\cos\beta+\cos\alpha\sin\beta.`$
 - The product of two matrices corresponds to **composition** of transformations: $`R(\alpha)R(\beta)x`$ means "first rotate by $`\beta`$, then by $`\alpha`$".
 
 ## 3. Detailed Step-by-Step Solution
@@ -91,9 +87,7 @@ Geometrically: two consecutive rotations about the origin combine into one rotat
 ## 4. Verification and Consistency Checks
 
 - **Special case $`\alpha=\beta=90^\circ`$:** $`R(90^\circ)=\begin{pmatrix}0&-1\\1&0\end{pmatrix}`$ (the matrix $`R`$ from Exercise 9).
-  ```math
-  R(90^\circ)^2=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}=R(180^\circ),
-  ```
+  $`\displaystyle R(90^\circ)^2=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\begin{pmatrix}0&-1\\1&0\end{pmatrix}=\begin{pmatrix}-1&0\\0&-1\end{pmatrix}=R(180^\circ),`$
   since $`\cos180^\circ=-1`$, $`\sin180^\circ=0`$. ✔
 - **Special case $`\beta=-\alpha`$:** $`R(\alpha)R(-\alpha)`$ should be $`I`$. Using $`\cos(-\alpha)=\cos\alpha`$, $`\sin(-\alpha)=-\sin\alpha`$, the (1,1) entry is $`\cos^2\alpha+\sin^2\alpha=1`$ and the (2,1) entry is $`\sin\alpha\cos\alpha-\cos\alpha\sin\alpha=0`$. ✔
 - **Determinant:** $`\det R(\theta)=\cos^2\theta+\sin^2\theta=1`$, and $`\det(R(\alpha)R(\beta))=1\cdot1=1=\det R(\alpha+\beta)`$. ✔

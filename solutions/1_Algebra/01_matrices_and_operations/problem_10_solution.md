@@ -21,9 +21,7 @@ Denote the columns of $`B`$ by $`b_1,b_2`$.
 
 - $`A`$ is $`2\times3`$ and $`B`$ is $`3\times2`$, so $`AB`$ is defined and is $`2\times2`$. Each column of $`B`$ is a vector in $`\mathbb R^3`$, so $`Ab_1`$ and $`Ab_2`$ are defined and lie in $`\mathbb R^2`$.
 - **Column view of a product:** if $`B=\begin{pmatrix}b_1 & b_2\end{pmatrix}`$ (written by columns), then
-  ```math
-  AB=\begin{pmatrix}Ab_1 & Ab_2\end{pmatrix}.
-  ```
+  $`\displaystyle AB=\begin{pmatrix}Ab_1 & Ab_2\end{pmatrix}.`$
   The $`j`$-th column of $`AB`$ is $`A`$ times the $`j`$-th column of $`B`$.
 
 ## 3. Detailed Step-by-Step Solution
@@ -82,8 +80,6 @@ The columns of $`AB`$ are $`Ab_1`$ and $`Ab_2`$ because column $`j`$ of $`AB`$ i
 ## 4. Verification and Consistency Checks
 
 - **Column-combination check (from Exercise 5):** $`Ab_1`$ should equal $`1\cdot a_1+(-1)\cdot a_2+3\cdot a_3`$, where $`a_1,a_2,a_3`$ are the columns of $`A`$:
-  ```math
-  1\begin{pmatrix}1\\0\end{pmatrix}-1\begin{pmatrix}2\\1\end{pmatrix}+3\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}-1\\2\end{pmatrix}. \ ✔
-  ```
+  $`\displaystyle 1\begin{pmatrix}1\\0\end{pmatrix}-1\begin{pmatrix}2\\1\end{pmatrix}+3\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}-1\\2\end{pmatrix}. \ ✔`$
 - **Second column:** $`2a_1+0a_2+1a_3=\begin{pmatrix}2\\0\end{pmatrix}+\begin{pmatrix}0\\1\end{pmatrix}=\begin{pmatrix}2\\1\end{pmatrix}`$. ✔
 - **Size check:** $`(2\times3)(3\times2)\to2\times2`$, and two columns of size 2 give exactly a $`2\times2`$ matrix. ✔

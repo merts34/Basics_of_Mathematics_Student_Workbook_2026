@@ -27,9 +27,7 @@ and explain how this multiplication performs one recurrence step: it creates the
 ## 2. Theoretical Background and Concepts
 
 - The **Fibonacci sequence** is defined by
-  ```math
-  \varphi_0=0,\quad \varphi_1=1,\quad \varphi_{k+1}=\varphi_k+\varphi_{k-1}.
-  ```
+  $`\displaystyle \varphi_0=0,\quad \varphi_1=1,\quad \varphi_{k+1}=\varphi_k+\varphi_{k-1}.`$
   (We write $`\varphi_k`$ for the Fibonacci numbers so that the letter $`F`$ is kept for the matrix.) Its terms are $`0,1,1,2,3,5,8,13,\dots`$
 - A **recurrence** computes each new term from previous terms. Because the Fibonacci rule uses the *two* previous terms, it is natural to keep a vector of two consecutive terms.
 - Powers of a matrix: $`F^{n+1}=F^nF`$.
@@ -124,9 +122,7 @@ and in general $`F^n=\begin{pmatrix}\varphi_{n+1}&\varphi_n\\\varphi_n&\varphi_{
 ## 4. Verification and Consistency Checks
 
 - **Induction step for the pattern:** if $`F^n=\begin{pmatrix}\varphi_{n+1}&\varphi_n\\\varphi_n&\varphi_{n-1}\end{pmatrix}`$, then
-  ```math
-  F^{n+1}=F^nF=\begin{pmatrix}\varphi_{n+1}+\varphi_n & \varphi_{n+1}\\ \varphi_n+\varphi_{n-1} & \varphi_n\end{pmatrix}=\begin{pmatrix}\varphi_{n+2}&\varphi_{n+1}\\\varphi_{n+1}&\varphi_n\end{pmatrix},
-  ```
+  $`\displaystyle F^{n+1}=F^nF=\begin{pmatrix}\varphi_{n+1}+\varphi_n & \varphi_{n+1}\\ \varphi_n+\varphi_{n-1} & \varphi_n\end{pmatrix}=\begin{pmatrix}\varphi_{n+2}&\varphi_{n+1}\\\varphi_{n+1}&\varphi_n\end{pmatrix},`$
   using the recurrence. ✔
 - **Determinant (Cassini's identity):** $`\det F=-1`$, so $`\det F^n=(-1)^n`$. For $`F^5`$: $`8\cdot3-5\cdot5=24-25=-1=(-1)^5`$. ✔ For $`F^4`$: $`5\cdot2-3\cdot3=1=(-1)^4`$. ✔
 - **Numerical check of one step:** $`F\begin{pmatrix}5\\3\end{pmatrix}=\begin{pmatrix}8\\5\end{pmatrix}`$, and indeed 3, 5, 8 are consecutive Fibonacci numbers. ✔

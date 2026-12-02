@@ -17,13 +17,9 @@ Compute $`Ax`$. Then express $`Ax`$ as a linear combination of the columns of $`
 
 - $`A`$ is $`2\times2`$ and $`x`$ is $`2\times1`$, so $`Ax`$ is defined and is a $`2\times1`$ vector.
 - **Row view:** each entry of $`Ax`$ is a row of $`A`$ times the vector $`x`$:
-  ```math
-  (Ax)_i=a_{i1}x_1+a_{i2}x_2.
-  ```
+  $`\displaystyle (Ax)_i=a_{i1}x_1+a_{i2}x_2.`$
 - **Column view:** if $`a_1,a_2`$ are the columns of $`A`$ and $`x=(x_1,x_2)^T`$, then
-  ```math
-  Ax=x_1a_1+x_2a_2.
-  ```
+  $`\displaystyle Ax=x_1a_1+x_2a_2.`$
   So $`Ax`$ is a **linear combination of the columns of $`A`$**, and the entries of $`x`$ are the weights (coefficients).
 
 ## 3. Detailed Step-by-Step Solution

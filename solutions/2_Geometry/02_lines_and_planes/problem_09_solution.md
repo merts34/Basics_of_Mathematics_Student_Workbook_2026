@@ -14,13 +14,9 @@ Compare the two formulas and explain their common connection with the normal dir
 ## 2. Theoretical Background and Concepts
 
 - Distance from $`(x_0,y_0)`$ to the line $`ax+by+c=0`$:
-  ```math
-  d=\frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}.
-  ```
+  $`\displaystyle d=\frac{|ax_0+by_0+c|}{\sqrt{a^2+b^2}}.`$
 - Distance from $`(x_0,y_0,z_0)`$ to the plane $`ax+by+cz+e=0`$:
-  ```math
-  d=\frac{|ax_0+by_0+cz_0+e|}{\sqrt{a^2+b^2+c^2}}.
-  ```
+  $`\displaystyle d=\frac{|ax_0+by_0+cz_0+e|}{\sqrt{a^2+b^2+c^2}}.`$
 - Both measure the length of the **projection onto the normal direction** of a vector from any point of the line/plane to the given point.
 
 ## 3. Detailed Step-by-Step Solution

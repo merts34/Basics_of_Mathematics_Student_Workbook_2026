@@ -54,9 +54,7 @@ Since $`\det=0`$, the matrix is **not invertible**. Concretely:
 
 - the rows span only a plane, not the whole space $`\mathbb R^3`$ (the second row adds no new direction);
 - the matrix squashes $`\mathbb R^3`$ into a lower-dimensional set, so different vectors are sent to the same image and the map cannot be reversed. For example, the nonzero vector $`x=(7,-5,1)^T`$ satisfies
-  ```math
-  \begin{pmatrix}1&2&3\\2&4&6\\0&1&5\end{pmatrix}\begin{pmatrix}7\\-5\\1\end{pmatrix}=\begin{pmatrix}7-10+3\\14-20+6\\0-5+5\end{pmatrix}=\begin{pmatrix}0\\0\\0\end{pmatrix}.
-  ```
+  $`\displaystyle \begin{pmatrix}1&2&3\\2&4&6\\0&1&5\end{pmatrix}\begin{pmatrix}7\\-5\\1\end{pmatrix}=\begin{pmatrix}7-10+3\\14-20+6\\0-5+5\end{pmatrix}=\begin{pmatrix}0\\0\\0\end{pmatrix}.`$
   If an inverse existed, we would get $`x=A^{-1}0=0`$, a contradiction.
 
 <sub>Explanation: because one row repeats information from another, the matrix loses a dimension. It sends a nonzero vector to zero, and no inverse could bring it back, so the matrix is not invertible.</sub>

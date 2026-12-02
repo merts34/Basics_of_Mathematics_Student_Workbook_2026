@@ -17,9 +17,7 @@ describes a scaling of the plane. Find $`S^{-1}`$ and explain geometrically what
 - $`S`$ acts on a vector $`(x,y)`$ as $`S(x,y)=(2x,\ \tfrac12y)`$: it **stretches horizontally by 2** and **compresses vertically by 2**.
 - The inverse transformation $`S^{-1}`$ must bring every vector back: $`S^{-1}(Sv)=v`$ and $`S(S^{-1}v)=v`$.
 - For a diagonal matrix with nonzero diagonal entries, the inverse is obtained by taking the reciprocal of each diagonal entry:
-  ```math
-  \begin{pmatrix}a&0\\0&d\end{pmatrix}^{-1}=\begin{pmatrix}\frac1a&0\\0&\frac1d\end{pmatrix}.
-  ```
+  $`\displaystyle \begin{pmatrix}a&0\\0&d\end{pmatrix}^{-1}=\begin{pmatrix}\frac1a&0\\0&\frac1d\end{pmatrix}.`$
 
 ## 3. Detailed Step-by-Step Solution
 

@@ -15,9 +15,7 @@ Then verify that $`(u+v)-v=u`$, and explain geometrically what adding two vector
 ## 2. Theoretical Background and Concepts
 
 - Vectors in $`\mathbb R^3`$ are added, subtracted and multiplied by numbers **coordinate by coordinate**:
-  ```math
-  u\pm v=(u_1\pm v_1,\ u_2\pm v_2,\ u_3\pm v_3),\qquad cu=(cu_1,\ cu_2,\ cu_3).
-  ```
+  $`\displaystyle u\pm v=(u_1\pm v_1,\ u_2\pm v_2,\ u_3\pm v_3),\qquad cu=(cu_1,\ cu_2,\ cu_3).`$
 - Geometrically, a vector is an arrow (a displacement). Adding vectors means doing one displacement after the other (the **triangle rule**), or equivalently taking the diagonal of the parallelogram built on the two arrows (the **parallelogram rule**).
 
 ## 3. Detailed Step-by-Step Solution
