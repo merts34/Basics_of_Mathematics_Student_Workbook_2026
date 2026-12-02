@@ -54,7 +54,7 @@ Three of the four entries are different, so $`AB\neq BA`$.
 
 ### Step 4 – What noncommutativity means
 
-Noncommutativity means that **in general $`XY\neq YX`$**: the order of the factors changes the result. The reason is visible in the definition: in $`AB`$ we combine *rows of $`A`$* with *columns of $`B`$*, while in $`BA`$ we combine *rows of $`B`$* with *columns of $`A`$* — these are completely different calculations.
+Noncommutativity means that **in general $`XY\neq YX`$**: the order of the factors changes the result. The reason is visible in the definition: in $`AB`$ we combine rows of $`A`$ with columns of $`B`$, while in $`BA`$ we combine rows of $`B`$ with columns of $`A`$ — these are completely different calculations.
 
 Geometrically, $`A`$ is a horizontal shear ($`x\mapsto x+2y`$) and $`B`$ scales and shears in a different way; doing "first $`B`$, then $`A`$" (that is $`AB`$ acting on a vector) is a different transformation from "first $`A`$, then $`B`$" ($`BA`$).
 
